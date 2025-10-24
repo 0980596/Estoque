@@ -73,6 +73,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <button type="submit">Cadastrar</button>
     </form>
+
+    <a href="index.php">cancelar</a>
+
 </body>
 
 </html>

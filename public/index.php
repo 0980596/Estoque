@@ -20,6 +20,8 @@ $produtos = $result ? $result ->fetch_all(mode: MYSQLI_ASSOC) : [];
 
 <body>
     <a href="/cadastrar.php"> Cadastrar Produtos </a>
+    <a href="/movimentar.php"> Movimetar </a>
+    
 
     <h1>Produtos</h1>
 
